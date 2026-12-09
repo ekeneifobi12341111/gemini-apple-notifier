@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gemini 任务状态中心</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand">
+        <img src="icons/icon128.png" alt="icon" class="logo" />
+        <div>
+          <h1>Gemini 通知中心</h1>
+          <p class="subtitle">通知常驻桌面，点击查看后才会消失</p>
+        </div>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="section-title">活跃窗口</div>
+      <div id="tab-list" class="card-list">
+        <div class="empty-state">暂无打开的 Gemini 标签页</div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-title">通知偏好</div>
+      <div class="settings-card">
+        <label class="toggle-row">
+          <span>任务开始执行 (Running)</span>
+          <input type="checkbox" id="notifyRunning" />
+        </label>
+        <label class="toggle-row">
+          <span>等待我操作 (Pending)</span>
+          <input type="checkbox" id="notifyPending" />
+        </label>
+        <label class="toggle-row">
+          <span>任务执行完成 (Done)</span>
+          <input type="checkbox" id="notifyDone" />
+        </label>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <button id="testPending" class="btn btn-amber">测试 Pending 通知</button>
+      <button id="testRunning" class="btn btn-blue">测试 Running 通知</button>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
